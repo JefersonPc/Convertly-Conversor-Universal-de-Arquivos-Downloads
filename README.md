@@ -93,7 +93,7 @@ Tudo o que foi criado, adicionado, aprimorado e corrigido nesta atualização:
 ### Opção 2 — Instalador `.EXE` Clássico (NSIS)
 👉 **[Download Direto — Convertly_1.0.2_x64-setup.exe](https://github.com/JefersonPc/Convertly-Conversor-Universal-de-Arquivos-Downloads/releases/download/v1.0.2/Convertly_1.0.2_x64-setup.exe)**
 
-📦 **[Ver Todas as Versões no GitHub Releases](https://github.com/JefersonPc/Convertly-Conversor-Universal-de-Arquivos-Downloads/releases/latest)**
+📦 **[Ver Todas as Versões no GitHub Releases](https://github.com/JefersonPc/Convertly-Conversor-Universal-de-Arquivos-Downloads/releases)**
 
 ### Passos de Instalação
 1. Baixe o arquivo `Convertly_1.0.2_x64_pt-BR.msi` (recomendado) ou `Convertly_1.0.2_x64-setup.exe`.
