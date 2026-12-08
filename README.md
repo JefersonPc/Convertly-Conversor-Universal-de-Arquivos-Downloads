@@ -164,27 +164,6 @@ Para publicar ou atualizar a release manualmente em **Releases → Draft a new r
 - [Rust Stable (rustup)](https://rustup.rs/)
 - Visual Studio C++ Build Tools (no Windows)
 
-### Comandos
-```bash
-# 1. Instalar dependências
-npm install
-
-# 2. Rodar versão Web em desenvolvimento (porta 3000)
-npm run dev
-
-# 3. Rodar aplicativo Desktop Tauri em desenvolvimento
-npm run tauri:dev
-
-# 4. Compilar instaladores oficiais Windows (.EXE + .MSI)
-npm run build:win
-```
-
-Os instaladores gerados ficarão disponíveis em:
-```text
-src-tauri/target/release/bundle/msi/Convertly_1.0.2_x64_pt-BR.msi
-src-tauri/target/release/bundle/nsis/Convertly_1.0.2_x64-setup.exe
-```
-
 ---
 
 ## 📄 Autor
