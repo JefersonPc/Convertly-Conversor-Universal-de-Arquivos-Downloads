@@ -9,7 +9,7 @@
     <img src="https://img.shields.io/github/v/release/JefersonPc/Convertly-Conversor-Universal-de-Arquivos-Downloads?label=Download%20.MSI%20&color=6366f1&style=for-the-badge" alt="Download MSI Oficial" />
   </a>
   <a href="https://github.com/JefersonPc/Convertly-Conversor-Universal-de-Arquivos-Downloads/releases/download/v1.0.2/Convertly_1.0.2_x64-setup.exe">
-    <img src="https://img.shields.io/github/v/release/JefersonPc/Convertly-Conversor-Universal-de-Arquivos-Downloads?label=Download%20.EXE&color=f43f5e&style=for-the-badge" alt="Download EXE Oficial" />
+    <img src="https://img.shields.io/github/v/release/JefersonPc/Convertly-Conversor-Universal-de-Arquivos-Downloads?label=Download%20.EXE(Recomendado)&color=f43f5e&style=for-the-badge" alt="Download EXE Oficial" />
   </a>
   <a href="https://github.com/JefersonPc/Convertly-Conversor-Universal-de-Arquivos-Downloads/releases">
     <img src="https://img.shields.io/github/downloads/JefersonPc/Convertly-Conversor-Universal-de-Arquivos-Downloads/total?label=Downloads&color=10b981&style=for-the-badge" alt="Total de Downloads" />
