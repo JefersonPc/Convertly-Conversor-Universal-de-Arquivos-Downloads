@@ -1,15 +1,15 @@
 # ⚡ Convertly — Conversor Universal de Arquivos
 
 <p align="center">
-  <strong>Versão Oficial v1.0.2 · Desktop & Web · Powered by Tauri v2 (Rust + React + TypeScript)</strong>
+  <strong>Versão Oficial v1.0.3 · Desktop & Web · Powered by Tauri v2 (Rust + React + TypeScript)</strong>
 </p>
 
 <p align="center">
-  <a href="https://github.com/JefersonPc/Convertly-Conversor-Universal-de-Arquivos-Downloads/releases/download/v1.0.2/Convertly_1.0.2_x64_pt-BR.msi">
-    <img src="https://img.shields.io/github/v/release/JefersonPc/Convertly-Conversor-Universal-de-Arquivos-Downloads?label=Download%20.MSI%20&color=6366f1&style=for-the-badge" alt="Download MSI Oficial" />
+  <a href="https://github.com/JefersonPc/Convertly-Conversor-Universal-de-Arquivos-Downloads/releases/download/v1.0.3/Convertly_1.0.3_x64_pt-BR.msi">
+    <img src="https://img.shields.io/github/v/release/JefersonPc/Convertly-Conversor-Universal-de-Arquivos-Downloads?label=Download%20.MSI%20(Recomendado)&color=6366f1&style=for-the-badge" alt="Download MSI Oficial" />
   </a>
-  <a href="https://github.com/JefersonPc/Convertly-Conversor-Universal-de-Arquivos-Downloads/releases/download/v1.0.2/Convertly_1.0.2_x64-setup.exe">
-    <img src="https://img.shields.io/github/v/release/JefersonPc/Convertly-Conversor-Universal-de-Arquivos-Downloads?label=Download%20.EXE(Recomendado)&color=f43f5e&style=for-the-badge" alt="Download EXE Oficial" />
+  <a href="https://github.com/JefersonPc/Convertly-Conversor-Universal-de-Arquivos-Downloads/releases/download/v1.0.3/Convertly_1.0.3_x64-setup.exe">
+    <img src="https://img.shields.io/github/v/release/JefersonPc/Convertly-Conversor-Universal-de-Arquivos-Downloads?label=Download%20.EXE&color=f43f5e&style=for-the-badge" alt="Download EXE Oficial" />
   </a>
   <a href="https://github.com/JefersonPc/Convertly-Conversor-Universal-de-Arquivos-Downloads/releases">
     <img src="https://img.shields.io/github/downloads/JefersonPc/Convertly-Conversor-Universal-de-Arquivos-Downloads/total?label=Downloads&color=10b981&style=for-the-badge" alt="Total de Downloads" />
@@ -20,115 +20,102 @@
 
 ## 📌 Sobre o Convertly
 
-O **Convertly** é uma plataforma moderna para Desktop e Web criada para converter arquivos de **áudio, vídeo, imagens e documentos** em alta fidelidade (mais de 200 formatos) e baixar **músicas, vídeos (até 4K) e playlists completas do YouTube em tempo real**, salvando tudo automaticamente na pasta escolhida no seu computador.
+O **Convertly** é uma plataforma moderna para Desktop e Web criada para converter arquivos de **áudio, vídeo, imagens e documentos** em alta fidelidade (mais de 200 formatos), **extrair áudio MP3 real diretamente de vídeos MP4** e baixar **músicas, vídeos (até 4K) e playlists completas do YouTube em tempo real**, salvando tudo automaticamente na pasta escolhida no seu computador.
 
-Desenvolvido em **Tauri v2 (Rust + React + TypeScript)**, o Convertly entrega uma interface elegante em **vidro cristalino translúcido com botões 3D táteis, brilho especular contínuo e animações fluidas**, com os motores nativos **FFmpeg**, **FFprobe**, **yt-dlp** e **Deno** integrados diretamente no instalador.
+Desenvolvido em **Tauri v2 (Rust + React + TypeScript)**, o Convertly entrega uma interface elegante em **vidro cristalino translúcido com botões 3D táteis, brilho especular contínuo, visualizador de ondas acústicas, efeitos festivos elegantes e animações fluidas**, com os motores nativos **FFmpeg**, **FFprobe**, **yt-dlp** e **Deno** integrados diretamente no instalador.
 
 ---
 
-## 🚀 Novidades Completas da Versão v1.0.2
+## 🚀 Novidades Completas da Versão v1.0.3
 
-Tudo o que foi criado, adicionado, aprimorado e corrigido nesta atualização:
+Tudo o que foi criado, adicionado, atualizado e corrigido na **v1.0.3** (além de todos os recursos consolidados da plataforma):
 
-### 🎨 1. Novo Sistema de Aparência, Temas e Personalização Moderna
-- **Central de Aparência em abas animadas** com visualizador interativo ao vivo:
-  - **8 Temas Completos prontos** (aplicação instantânea em 1 clique).
-  - **8 Cores de Destaque Globais** que atualizam botões 3D, ícones ativos, barras de progresso, bordas e luz ambiente em todo o aplicativo.
-  - **4 Materiais Translúcidos** (incluindo **Vidro Cristalino** com controle contínuo de transparência de 0% a 100%).
-  - **4 Atmosferas de Fundo Ambiente** (incluindo **Malha Fluida** com movimento orgânico opcional).
-  - **Geometria e leitura configuráveis**: cantos fluidos, densidade de interface e escala tipográfica.
-- **Novo Padrão Oficial Pré-configurado**:
-  - Modo Claro · Destaque **Índigo** · **Vidro Cristalino 100%** · **Malha Fluida com movimento** · Cantos Fluidos · Densidade Confortável · Escala 94% · Ritmo Ágil (130 ms) · Transição **Foco Óptico** · Todos os 4 efeitos visuais ativados · **Volume padrão das notificações em 50%**.
+### 🎬 1. Novo Conversor & Extrator Real de Vídeo MP4 → MP3 no Estúdio de Áudio
+- **Cartão e botão dedicado `Vídeo MP4 → MP3`** diretamente no **Estúdio de Áudio & Masterização**:
+  - Permite selecionar vídeos **`.MP4`, `.MOV`, `.MKV`, `.WEBM`, `.AVI` e `.M4V`** além de todos os formatos de áudio (`.MP3`, `.M4A`, `.WAV`, `.FLAC`, `.AAC`, `.OGG`, `.OPUS`, `.WMA`).
+  - Ao escolher um vídeo no Estúdio de Áudio, o formato de saída já vem pré-configurado para **MP3 320 kbps · 44.1 kHz · Estéreo**.
+- **Motor Real de Extração (Desktop FFmpeg + Codificador MP3 Real no Navegador)**:
+  - **No Convertly Desktop**: extração nativa em Rust via **FFmpeg** (`libmp3lame`, `flac`, `aac`, `libvorbis`, `libopus`, `pcm_s16le`) com preservação de tags ID3 e altíssima velocidade.
+  - **Na Versão Web**: decodificação acústica + reamostragem precisa + codificador real **MPEG-1 Layer III (`.mp3`)**, gerando arquivos `.mp3` genuínos e reproduzíveis em qualquer player.
+- **Alternância Inteligente no Painel de Conversão**: alterne com 1 clique entre **Extrair Áudio (MP3 / WAV / FLAC / M4A / AAC / OGG / OPUS)** e **Converter Vídeo**, com controles dedicados de bitrate, sample rate e canais.
 
-### 💎 2. Botões 3D Táteis e Brilho Especular Automático Contínuo
-- Todos os botões do aplicativo foram atualizados para um **acabamento 3D moderno** com relevo, sombra escultural e resposta física ao clique.
-- **Brilho diagonal contínuo em loop**: reflexo suave passando automaticamente nos botões principais, emblema da marca, ícones ativos e selos de destaque — sem precisar posicionar o mouse por cima.
+### 🌊 2. Visualizador Acústico com Efeito de Ondas ao Vivo
+- O espectro do **Estúdio de Áudio & Masterização** ganhou **animação contínua de ondas sonoras em tempo real**:
+  - 16 barras harmônicas em movimento fluido com aceleração por GPU, duas ondas senoidais translúcidas em movimento contrário e aura luminosa dinâmica.
+  - Adaptação automática às **8 Cores de Destaque** e modos **Claro / Escuro**, respeitando preferências de movimento reduzido.
 
-### 🎬 3. Novo Motor de Animações e Transições de Página
-- **5 Transições reais ao trocar de tela**: *Zoom Cristalino*, *Deslizar Vertical*, *Deslizar Lateral*, *Foco Óptico* e *Instantâneo*.
-- **4 Efeitos Visuais independentes**: elevação de cartões ao passar o mouse, brilho especular nos botões, micro-movimento nos ícones e animações de entrada nos modais.
-- **Palco de demonstração ao vivo** na aba de Animações para visualizar cada transição na hora.
+### ❄️ 3. Novos Efeitos de Natal Elegantes e Profissionais (Edição Festiva)
+- **Neve cristalina multi-camada (60 FPS)**: flocos suaves em 3 planos de profundidade com brilho sutil, paleta calibrada para contraste limpo no **Modo Claro** e brilho perolado/champanhe no **Modo Escuro**.
+- **Micro-luzes champanhe discretas no topo**: guirlanda minimalista translúcida com pontos luminosos suaves que não bloqueiam cliques nem atrapalham a leitura.
+- **Controle instantâneo em 1 clique**: novo botão 3D de floco de neve na barra superior e interruptor em **Aparência → Efeitos Visuais Elegantes** (com pausa automática quando o app está em segundo plano).
 
-### 🎛️ 4. Cinco Estúdios Especializados Independentes
-- Cada categoria do menu lateral agora possui **sua própria tela dedicada**, identidade visual, resumo técnico, formatos recomendados e área de seleção exclusiva:
-  - **Conversor Geral** (fluxo universal para +200 formatos)
-  - **Áudio Local** (MP3, WAV, FLAC, M4A, AAC, OGG, OPUS, WMA, AIFF e mais)
-  - **Vídeo Local** (MP4, MKV, WEBM, MOV, AVI, WMV, GIF e extração de áudio)
-  - **Imagem** (PNG, JPG, WEBP, AVIF, BMP e **ICO multi-resolução**)
-  - **Documentos** (PDF, TXT, CSV, JSON, HTML, Markdown e mais)
+### 🪟 4. Correção Definitiva da Abertura em Tela Cheia no Windows (Zero Tela Bugada)
+- **Resolvido o bug de laterais pretas e quadrado branco no centro ao abrir o app**:
+  - A janela principal agora inicia oculta com cor de fundo sincronizada ao tema salvo (`#f4f6fb` no Claro / `#0a0c12` no Escuro) e só é exibida e maximizada automaticamente após o primeiro quadro da interface estar 100% renderizado.
+  - Abertura limpa, profissional e instantânea ocupando toda a tela de trabalho sem flashes ou saltos de redimensionamento.
 
-### 🔍 5. Nova Tela Moderna de Confirmação e Inspeção de Arquivos
-- Ao selecionar arquivos do computador ou arrastá-los para o estúdio, o aplicativo abre uma **tela moderna de revisão completa** antes de iniciar:
-  - Exibe nome, extensão, tamanho exato, MIME, data de modificação e capa/miniatura real.
-  - Mostra **todas as informações técnicas detectadas** (duração, bitrate, taxa de amostragem, canais, resolução, FPS, dimensões, megapixels, páginas, palavras, linhas e codificação).
-  - Mostra os formatos compatíveis disponíveis, pasta de destino e botões 3D de **Cancelar** e **Prosseguir**.
+### 🎨 5. Central de Aparência, Botões 3D, Brilho Automático e Animações
+- **8 Temas Completos**, **8 Cores de Destaque Globais**, **4 Materiais Translúcidos** (**Vidro Cristalino 0%–100%**), **4 Atmosferas de Fundo** (**Malha Fluida**), cantos fluidos, densidade e escala tipográfica.
+- **Padrão Oficial Pré-configurado**: Modo Claro · Destaque **Índigo** · **Vidro Cristalino 100%** · **Malha Fluida** · Cantos Fluidos · Ritmo Ágil (130 ms) · Transição **Foco Óptico** · Volume de notificações em **50%**.
+- **Botões 3D táteis com brilho especular diagonal contínuo automático** (sem precisar passar o mouse), 5 transições reais de tela e botão 3D direto na barra superior para alternar o **Menu Lateral Compacto (Somente Ícones)** em 1 clique.
 
-### ⚡ 6. Nova Tela "Sobre o Convertly" & "Motor PC 100% Ativo"
-- Ao clicar no emblema **Convertly** (no menu lateral ou barra superior) ou no selo **Motor PC 100% Ativo**, abre uma janela explicativa elegante detalhando o funcionamento do aplicativo e do motor nativo local.
+### 🎛️ 6. Cinco Estúdios Especializados, Tela de Confirmação e Proteção Nativa
+- **5 Estúdios dedicados**: Conversor Geral (+200 formatos), Estúdio de Áudio & MP4→MP3, Suíte de Vídeo, Laboratório de Imagem (com gerador **.ICO multi-resolução 16×16 a 256×256**) e Mesa de Documentos.
+- **Tela Moderna de Confirmação e Inspeção de Arquivos** exibindo metadados técnicos completos, capa/miniatura real, formatos compatíveis e pasta de destino antes de iniciar.
+- **Janela "Sobre o Convertly & Motor PC 100% Ativo"** acessível pelo emblema da marca ou indicador do motor.
+- **Interface 100% limpa e protegida**: zero barras de rolagem visíveis, zero contornos pretos ao clicar, zero caixinhas pretas no mouse (tooltips nativos removidos globalmente) e bloqueio de menu de contexto, seleção acidental e arraste de ícones.
 
-### 🧭 7. Botão 3D Direto para Menu Lateral Compacto (1 Clique)
-- Novo botão 3D fixo na barra superior, logo ao lado do menu lateral, para recolher e expandir o modo **Somente Ícones** diretamente de qualquer tela — sincronizado automaticamente com *Aparência*.
-
-### 🪟 8. Polimento Nativo de Aplicativo Desktop & Proteção da Interface
-- **Abertura automática em tela cheia**: o aplicativo Desktop já inicia automaticamente maximizado ocupando toda a tela, mantendo os controles de minimizar, restaurar e fechar totalmente funcionais.
-- **Modais flutuantes de alto contraste**: leitura sempre nítida em todas as janelas sobrepostas, mesmo com o vidro translúcido em 100%.
-- **Sem barras de rolagem visíveis**: rolagem suave mantida em todas as telas sem barras laterais ou inferiores poluindo o visual.
-- **Sem contorno preto ao clicar**: eliminação total da borda preta padrão do navegador ao clicar em botões.
-- **Sem caixinhas pretas ao passar o mouse**: remoção completa de todos os tooltips nativos pretos do navegador em toda a interface.
-- **Proteção nativa da interface**: bloqueio de menu de botão direito, seleção acidental de textos, arraste de imagens/ícones e atalhos de inspeção do navegador (preservando digitação e colagem livres nos campos de entrada).
-
-### 🛡️ 9. Segurança, Integridade e Redução de Falsos Positivos de Antivírus
-- **Novo Instalador Oficial `.MSI` (Microsoft Windows Installer)** além do `.EXE` (NSIS), reduzindo drasticamente avisos heurísticos de antivírus ao utilizar o instalador nativo `msiexec.exe`.
-- **Atualizador seguro sem auto-execução silenciosa**: ao baixar uma nova versão, o Convertly salva o instalador oficial na pasta **Downloads** e apenas exibe o arquivo no Explorador de Arquivos para execução explícita pelo usuário.
-- **Bootstrapper WebView2 assinado pela Microsoft** embutido diretamente no pacote.
-- **Varredura automática Microsoft Defender + Checksums SHA-256 (`SHA256SUMS.txt`) + GitHub Build Provenance Attestation** em cada release publicada.
+### 🛡️ 7. Segurança, Remoção de Falsos Positivos de Antivírus e Integridade
+- **Instalador Oficial `.MSI` (Microsoft Windows Installer)** além do `.EXE` (NSIS), reduzindo drasticamente avisos heurísticos de antivírus ao utilizar o instalador nativo `msiexec.exe`.
+- **Atualizador seguro sem auto-execução silenciosa**: ao baixar uma atualização, o Convertly salva o instalador oficial na pasta **Downloads** e apenas o exibe no Explorador de Arquivos para execução explícita pelo usuário.
+- **Bootstrapper WebView2 assinado pela Microsoft** embutido no pacote + **Varredura automática Microsoft Defender (`MpCmdRun.exe`)** + **Checksums SHA-256 (`SHA256SUMS.txt`)** + compatibilidade corrigida no GitHub Actions para repositórios privados e públicos.
 
 ---
 
 ## 📥 Como Baixar e Instalar no Windows
 
 ### Opção 1 — Instalador Nativo `.MSI` (Recomendado · Menor chance de aviso do Antivírus)
-👉 **[Download Direto — Convertly_1.0.2_x64_pt-BR.msi](https://github.com/JefersonPc/Convertly-Conversor-Universal-de-Arquivos-Downloads/releases/download/v1.0.2/Convertly_1.0.2_x64_pt-BR.msi)**
+👉 **[Download Direto — Convertly_1.0.3_x64_pt-BR.msi](https://github.com/JefersonPc/Convertly-Conversor-Universal-de-Arquivos-Downloads/releases/download/v1.0.3/Convertly_1.0.3_x64_pt-BR.msi)**
 
 ### Opção 2 — Instalador `.EXE` Clássico (NSIS)
-👉 **[Download Direto — Convertly_1.0.2_x64-setup.exe](https://github.com/JefersonPc/Convertly-Conversor-Universal-de-Arquivos-Downloads/releases/download/v1.0.2/Convertly_1.0.2_x64-setup.exe)**
+👉 **[Download Direto — Convertly_1.0.3_x64-setup.exe](https://github.com/JefersonPc/Convertly-Conversor-Universal-de-Arquivos-Downloads/releases/download/v1.0.3/Convertly_1.0.3_x64-setup.exe)**
 
-📦 **[Ver Todas as Versões no GitHub Releases](https://github.com/JefersonPc/Convertly-Conversor-Universal-de-Arquivos-Downloads/releases)**
+📦 **[Ver Todas as Versões no GitHub Releases](https://github.com/JefersonPc/Convertly-Conversor-Universal-de-Arquivos-Downloads/releases/latest)**
 
 ### Passos de Instalação
-1. Baixe o arquivo `Convertly_1.0.2_x64_pt-BR.msi` (recomendado) ou `Convertly_1.0.2_x64-setup.exe`.
+1. Baixe o arquivo `Convertly_1.0.3_x64_pt-BR.msi` (recomendado) ou `Convertly_1.0.3_x64-setup.exe`.
 2. Dê um duplo clique no instalador e siga o assistente em Português (PT-BR).
 3. Caso o **Windows SmartScreen** exiba o aviso de editor independente (comum em apps open-source sem certificado pago), clique em **"Mais informações"** e depois em **"Executar assim mesmo"**.
-4. Pronto! O **Convertly v1.0.2** já estará pronto no Menu Iniciar e na Área de Trabalho com **FFmpeg**, **yt-dlp** e **Deno** integrados.
+4. Pronto! O **Convertly v1.0.3** já estará pronto no Menu Iniciar e na Área de Trabalho com **FFmpeg**, **yt-dlp** e **Deno** integrados.
 
 ---
 
 ## 🛡️ Segurança e Verificação (Sem Vírus)
 
-O Convertly é **100% open-source** e compilado de forma pública e auditável no **GitHub Actions**:
-- **Zero coleta de dados ou telemetria**: suas conversões acontecem 100% localmente no seu PC.
+O Convertly é **100% open-source** e compilado de forma auditável no **GitHub Actions**:
+- **Zero coleta de dados ou telemetria**: todas as conversões e extrações de áudio acontecem 100% localmente no seu PC.
 - **Checksums SHA-256 (`SHA256SUMS.txt`)**: confira a integridade do instalador baixado no PowerShell:
   ```powershell
-  Get-FileHash .\Convertly_1.0.2_x64_pt-BR.msi -Algorithm SHA256
+  Get-FileHash .\Convertly_1.0.3_x64_pt-BR.msi -Algorithm SHA256
   ```
-- **Varredura Microsoft Defender & Build Provenance Attestation**: cada release passa por verificação automática no runner Windows e recebe atestado criptográfico oficial do GitHub.
-- **Dica para desenvolvedores (remoção definitiva do SmartScreen em 100% dos PCs)**: configure os secrets `WINDOWS_CERTIFICATE_BASE64` e `WINDOWS_CERTIFICATE_PASSWORD` no repositório para assinar automaticamente `.exe` e `.msi` via Authenticode, ou envie o instalador publicado gratuitamente para análise oficial na [Microsoft Security Intelligence (WDSI)](https://www.microsoft.com/en-us/wdsi/filesubmission).
+- **Varredura Microsoft Defender**: cada build passa por escaneamento automático do Microsoft Defender no runner Windows antes de ser publicada.
+- **Remoção definitiva do SmartScreen em 100% dos PCs**: configure os secrets `WINDOWS_CERTIFICATE_BASE64` e `WINDOWS_CERTIFICATE_PASSWORD` no repositório para assinar automaticamente `.exe` e `.msi` via Authenticode, ou envie o instalador publicado gratuitamente para análise oficial na [Microsoft Security Intelligence (WDSI)](https://www.microsoft.com/en-us/wdsi/filesubmission).
 
 ---
 
-## 🏷️ Configuração da Release v1.0.2 no GitHub Releases
+## 🏷️ Configuração da Release v1.0.3 no GitHub Releases
 
 Para publicar ou atualizar a release manualmente em **Releases → Draft a new release** (ou automaticamente via aba **Actions → Build Convertly Desktop → Run workflow**):
 
-| Campo do GitHub Releases | Valor Oficial v1.0.2 |
+| Campo do GitHub Releases | Valor Oficial v1.0.3 |
 | :--- | :--- |
-| **Choose a tag** | `v1.0.2` |
-| **Select a previous tag to create generated release notes** | `v1.0.1` |
-| **Release title** | `Convertly Desktop v1.0.2 — Novo Design Cristal 3D, 5 Estúdios, Animações e Segurança` |
-| **Release notes** | Gerado automaticamente a partir de `CHANGELOG.md` + `.github/release.yml` + comparação `v1.0.1...v1.0.2` |
-| **Assets anexados** | `Convertly_1.0.2_x64_pt-BR.msi`, `Convertly_1.0.2_x64-setup.exe`, `SHA256SUMS.txt`, `README.md`, `CHANGELOG.md` |
+| **Choose a tag** | `v1.0.3` |
+| **Select a previous tag to create generated release notes** | `v1.0.2` |
+| **Release title** | `Convertly Desktop v1.0.3 — Extração MP4→MP3 Real, Efeitos de Natal, Ondas Acústicas e Abertura Limpa` |
+| **Release notes** | Gerado automaticamente a partir de `CHANGELOG.md` + `.github/release.yml` + comparação `v1.0.2...v1.0.3` |
+| **Assets anexados** | `Convertly_1.0.3_x64_pt-BR.msi`, `Convertly_1.0.3_x64-setup.exe`, `SHA256SUMS.txt`, `README.md`, `CHANGELOG.md` |
 
-> Veja o histórico completo e detalhado de alterações em [`CHANGELOG.md`](./CHANGELOG.md).
+> Veja o histórico completo e detalhado de todas as versões em [`CHANGELOG.md`](./CHANGELOG.md).
 
 ---
 
@@ -148,6 +135,8 @@ Para publicar ou atualizar a release manualmente em **Releases → Draft a new r
 | Recurso | Versão Web | Convertly Desktop (`.MSI` / `.EXE`) |
 | :--- | :---: | :---: |
 | 5 Estúdios Especializados + Tela de Inspeção de Arquivos | ✅ | ✅ |
+| Extração Real de Vídeo MP4 → MP3 (até 320 kbps) | ✅ | ✅ (FFmpeg Nativo) |
+| Visualizador de Ondas Acústicas & Efeitos de Natal Elegantes | ✅ | ✅ |
 | Central de Aparência, Temas, Botões 3D e Animações | ✅ | ✅ |
 | Batch Mode (Lote) e Histórico de Conversões | ✅ | ✅ |
 | Download real do YouTube (MP3 / MP4 / 4K / Playlists) | — | ✅ |
@@ -164,9 +153,29 @@ Para publicar ou atualizar a release manualmente em **Releases → Draft a new r
 - [Rust Stable (rustup)](https://rustup.rs/)
 - Visual Studio C++ Build Tools (no Windows)
 
+### Comandos
+```bash
+# 1. Instalar dependências
+npm install
+
+# 2. Rodar versão Web em desenvolvimento (porta 3000)
+npm run dev
+
+# 3. Rodar aplicativo Desktop Tauri em desenvolvimento
+npm run tauri:dev
+
+# 4. Compilar instaladores oficiais Windows (.EXE + .MSI)
+npm run build:win
+```
+
+Os instaladores gerados ficarão disponíveis em:
+```text
+src-tauri/target/release/bundle/msi/Convertly_1.0.3_x64_pt-BR.msi
+src-tauri/target/release/bundle/nsis/Convertly_1.0.3_x64-setup.exe
+```
+
 ---
 
 ## 📄 Autor
 
 Desenvolvido por **JefersonPc** — [Downloads Oficiais no GitHub Releases](https://github.com/JefersonPc/Convertly-Conversor-Universal-de-Arquivos-Downloads/releases)
-
